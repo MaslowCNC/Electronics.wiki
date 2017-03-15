@@ -4,11 +4,11 @@ We've done our best to keep the electronics for Maslow as simple as possible.
 
 ### Step 1: Identifying Parts
 There are five pieces to the Maslow electronics system. Shown in the picture below from left to right and top to bottom they are:
-1)The Motor/Encoder/Gear Box Units
-2)Motor Wires
-3)Motor Controller Arduino Shield
-4)Arduino Mega 2560 Compatible Microcontroller with USB Cable
-5)12V DC 5A / 110-250V AC Power Supply
+1. The Motor/Encoder/Gear Box Units
+2. Motor Wires
+3. Motor Controller Arduino Shield
+4. Arduino Mega 2560 Compatible Microcontroller with USB Cable
+5. 12V DC 5A / 110-250V AC Power Supply
 ![Identifying Parts](https://github.com/MaslowCNC/Electronics/blob/master/Documentation/Identifying%20Parts.jpg)
 
 ### Step 2: Attach Heatsinks
