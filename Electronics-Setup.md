@@ -33,3 +33,5 @@ Plug the USB cord into the Arduino and into your computer. Note that the "USB" l
 
 ### Step 7: Proceed
 You have finished setting up the Maslow electronics system. Proceed to the next step and install the open source Maslow Firmware on your Arduino.
+
+You have now completed the Electronics Setup of the Maslow CNC machine! In the [next step](https://github.com/MaslowCNC/Firmware/wiki/Firmware-Setup) you will install the Firmware. 
