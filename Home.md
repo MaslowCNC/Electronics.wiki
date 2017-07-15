@@ -3,3 +3,5 @@
 
 
 Welcome to the Electronics wiki!
+
+*[DIY PCB Parts List](https://github.com/MaslowCNC/Electronics/wiki/DIY-PCB-Parts-List)
