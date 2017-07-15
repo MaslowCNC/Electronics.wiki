@@ -1,7 +1,7 @@
 **MaslowCNC Wiki: Electronics** | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
 | [Mechanics](https://github.com/MaslowCNC/Mechanics/wiki) | [Software](https://github.com/MaslowCNC/GroundControl/wiki)| [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
 
-#DIY PCB Parts List
+# DIY PCB Parts List
 
 | Part               | Part Number          |Qty | Pinout-Location?|
 | -------------------|:--------------------:|:---:|:---------------|
