@@ -24,7 +24,7 @@ Attach the Arduino shield onto the Arduino Mega
 ![Attach Arduino](https://github.com/MaslowCNC/Electronics/blob/master/Documentation/Attach%20Arduino.jpg)
 
 ### Step 4: Connect The Motors
-Attach the motors to the Arduino shield. **Note that the motors connect to ports 1 and 3 not 1 and 2**. This is to better distribute the motor power draw across both motor driver chips.
+Attach the motors to the Arduino shield. **Note that the motors connect to ports 1 and 3 not 1 and 2**. This is to better distribute the motor power draw across both motor driver chips.  Port 3 controls the left motor and Port 1 the right motor (as viewed when facing the MaslowCNC).
 ![Attach Motors](https://github.com/MaslowCNC/Electronics/blob/master/Documentation/Attach%20Motors.jpg)
 
 ### Step 5: Connect The Power Supply
