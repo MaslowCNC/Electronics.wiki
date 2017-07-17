@@ -4,7 +4,7 @@
 
 # DIY PCB Parts List
 
-| Part               | Part Number          |Qty | Pinout-Location?|
+| Part               | Part Number          |Qty | Pinout-Location|
 | -------------------|:--------------------:|:---:|:---------------|
 |XH-Series Connectors| 455-2271-ND|3|J1-3|
 |Power Jack|CP-002A-ND|1|J4|
