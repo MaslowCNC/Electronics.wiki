@@ -16,8 +16,8 @@
 |Indicator LED|Grn Dif 0805 SMD|475-1410-1-ND|DigiKey|2|LED 1-2|
 |Current Limiting R1|270 OHM 5% 1/8W 0805|RMCF0805JT270RCT-ND|DigiKey|1|R1|
 |Current Limiting R2|330 OHM 5% 1/2W 0805|P330ADCT-ND|DigiKey|1|R2|
-|25x25mm Heatsink|Custom||Custom|2|N/A|
+|25x25mm Heatsink||ATS1319-ND|DigiKey|2|N/A|
 |PCB Board|[Design Files](https://github.com/MaslowCNC/Electronics/tree/master/PowerDistribution)||Custom|1|N/A|
 |Motor Connector Housing|Housing 2.5MM XH 6POS|455-2218-ND|DigiKey|4|N/A|
 |Motor Connector Contacts Crimp|XH 22-28AWG|455-1135-1-ND|DigiKey|12|N/A|
-|Power Supply||||1|N/A|
+|Power Supply|5A 12V DC, 5.5mmx2.1mm barrel connector, center pin +|96PSA-A60W12V1-1-ND|DigiKey|1|N/A|
