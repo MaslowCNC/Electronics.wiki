@@ -17,7 +17,7 @@
 |Current Limiting R1|270 OHM 5% 1/8W 0805|RMCF0805JT270RCT-ND|DigiKey|1|R1|
 |Current Limiting R2|330 OHM 5% 1/2W 0805|P330ADCT-ND|DigiKey|1|R2|
 |25x25mm Heatsink|Custom||Custom|2|N/A|
-|PCB Board|Custom||Custom|1|N/A|
+|PCB Board|[Design Files](https://github.com/MaslowCNC/Electronics/tree/master/PowerDistribution)||Custom|1|N/A|
 |Motor Connector Housing|Housing 2.5MM XH 6POS|455-2218-ND|DigiKey|4|N/A|
 |Motor Connector Contacts Crimp|XH 22-28AWG|455-1135-1-ND|DigiKey|12|N/A|
 |Power Supply||||1|N/A|
