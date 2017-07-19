@@ -6,3 +6,4 @@ Welcome to the Electronics wiki!
 
 * [DIY PCB Parts List](https://github.com/MaslowCNC/Electronics/wiki/DIY-PCB-Parts-List)
 * [Electronics Setup](https://github.com/MaslowCNC/Electronics/wiki/Electronics-Setup)
+* [Notes & suggestions on building a DIY board](https://github.com/MaslowCNC/Electronics/wiki/Notes-&-suggestions-on-building-a-DIY-board)
