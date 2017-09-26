@@ -19,5 +19,5 @@
 |25x25mm Heatsink||ATS1319-ND|DigiKey|2|N/A|
 |PCB Board|[Design Files](https://github.com/MaslowCNC/Electronics/tree/master/PowerDistribution)||Custom|1|N/A|
 |Motor Connector Housing|Housing 2.5MM XH 6POS|455-2218-ND|DigiKey|4|N/A|
-|Motor Connector Contacts Crimp|XH 22-28AWG|455-1135-1-ND|DigiKey|12|N/A|
+|Motor Connector Contacts Crimp|XH 22-28AWG|455-1135-1-ND|DigiKey|24|N/A|
 |Power Supply|5A 12V DC, 5.5mmx2.1mm barrel connector, center pin +|96PSA-A60W12V1-1-ND|DigiKey|1|N/A|
