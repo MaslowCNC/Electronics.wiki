@@ -16,7 +16,7 @@ There are five pieces to the Maslow electronics system. Shown in the picture bel
 ![Identifying Parts](https://github.com/MaslowCNC/Electronics/blob/master/Documentation/Identifying%20Parts.jpg)
 
 ### Step 2: Attach Heatsinks
-Attach the sticky backed heat sinks found in your hardware bag to the motor controller shield. (Note orientation)
+Attach the sticky backed heat sinks found in your hardware bag to the motor controller shield. (Note orientation of heatsinks)
 ![Attach Heatsinks](https://github.com/MaslowCNC/Electronics/blob/master/Documentation/Attach%20Heat%20Sinks.jpg)
 
 ### Step 3: Connect Arduino Shield
