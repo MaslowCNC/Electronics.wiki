@@ -2,4 +2,4 @@
 | [Mechanics](https://github.com/MaslowCNC/Mechanics/wiki) | [Software](https://github.com/MaslowCNC/GroundControl/wiki)| [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
 
 
-The instructions previously found here have been moved into the Community Garden [here](http://maslowcommunitygarden.org/Electronics.html?instructions=True)
+The instructions previously found on this page have been moved into the Community Garden [here](http://maslowcommunitygarden.org/Electronics.html?instructions=True)
